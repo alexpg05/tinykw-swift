@@ -6,18 +6,18 @@ let languages = ["de", "en", "es", "fr", "it", "ja", "pt", "zh"]
 // Binaries: in the tinykw repository, a copy of libs/ios in libs/ (cp -R ../../libs/ios libs).
 // In tinykw-swift, the zips attached to its GitHub release (set by ci/build_swift_package.py).
 let checksums = [
-    "de": "f0ad055c01c8ed96bfec5cc3e3810c4df7efab848ce9b85bf7c54cea6503db85",
-    "en": "0aacec26980a176992572fc366f57b028e1f4b977b273246dd9d80c23309cc18",
-    "es": "37365a90442859c08d914f059f1e4a3d2304702e9ae6da256ee1523c5061771f",
-    "fr": "3c1aeb3872c2fd187e2b4d7078c414631448a6381328af67dddd11b56740ed7f",
-    "it": "986a17863ccfe8ea4eb66566b8f6de6b63ee91f858774af45aa0c821ed233369",
-    "ja": "b7df54680c4c837145fa3434b78400d5b277d05f045b5e785b12db672cd2414d",
-    "pt": "9333eee2516230e2b906b436f688cb0816bbec6b859edcdc9da8884776353224",
-    "zh": "8cd377bce4523e770a7fe178b6e8cd200cf1a254f5b6027b813f911cc9e292b5",
+    "de": "27524af351f8fb683a02c931e3e1d7061e9fc01ac7cca092f6841ec87c5f20ff",
+    "en": "a808509ec5318ad588d0e43610b3c708ec4942766908b3888a5928ddb2bf2365",
+    "es": "a9dc1d065950ae9021b52ed4a4fc110329d99a6e6a2020a0bd8c6bfb2203342c",
+    "fr": "8c2dd814564333a3efd61363f458c85ae726a345422e94ff7afe2046a62a702f",
+    "it": "ab5ec65f6a5b155721c701f0d048144558c4f9078a50a1af44080728f9eb872f",
+    "ja": "78cbb5d59b8424a9045ec9749553c84ff62b331630d6afdc7e531a1436c91471",
+    "pt": "4e6eb066f66196b3fb1db8879e50aebb723b59476475241270e551bac147fff8",
+    "zh": "5ddbc1fbe59d9253bd959c941983c64af6ee9dd730e6de2721b31e320a97861b",
 ]
 
 func binary(_ lang: String) -> Target {
-    .binaryTarget(name: "TinyKW_\(lang)", url: "https://github.com/alexpg05/tinykw-swift/releases/download/1.1.12/TinyKW_\(lang).xcframework.zip", checksum: checksums[lang]!)
+    .binaryTarget(name: "TinyKW_\(lang)", url: "https://github.com/alexpg05/tinykw-swift/releases/download/1.2.0/TinyKW_\(lang).xcframework.zip", checksum: checksums[lang]!)
 }
 
 let package = Package(

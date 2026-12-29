@@ -6,14 +6,14 @@ For iOS apps written in Swift (iOS 15+).
 
 In Xcode: File > Add Package Dependencies, enter `https://github.com/alexpg05/tinykw-swift`, then select the languages to include in the app (TinyKW-en, TinyKW-fr, ...). Several languages can be used in the same app.
 
-Or in a `Package.swift`:
+Or, to use it from another Swift package, in its `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/alexpg05/tinykw-swift", from: "1.1.12"),
+    .package(url: "https://github.com/alexpg05/tinykw-swift", from: "1.2.0"),
 ],
 targets: [
-    .target(name: "MyApp", dependencies: [.product(name: "TinyKW-en", package: "tinykw-swift")]),
+    .target(name: "MyLibrary", dependencies: [.product(name: "TinyKW-en", package: "tinykw-swift")]),
 ]
 ```
 
@@ -33,6 +33,8 @@ try engine.processFrame(samples) // [Int16] of 480 samples at 16 kHz, calls the 
 ```
 
 To use the microphone, add `NSMicrophoneUsageDescription` to the app's Info.plist.
+
+See [examples/ios](https://github.com/alexpg05/tinykw/tree/main/examples/ios) for a full example.
 
 ## License
 
